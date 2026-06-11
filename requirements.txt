@@ -1,9 +1,23 @@
+# 基础依赖
 requests>=2.28.0
 beautifulsoup4>=4.11.0
 pandas>=1.5.0
+numpy>=1.21.0
+
+# NLP处理
 jieba>=0.42.1
 snownlp>=0.12.3
+zhconv>=1.7.0
+
+# 机器学习（智能去重）
+scikit-learn>=1.0.0
+
+# 可视化
 matplotlib>=3.5.0
-wordcloud>=1.8.1
 seaborn>=0.12.0
-numpy>=1.21.0
+wordcloud>=1.8.1
+plotly>=5.14.0
+pyecharts>=2.0.0
+
+# 调度（可选）
+apscheduler>=3.10.0
